@@ -89,9 +89,9 @@
    "venue": "高知",
    "race_no": 11,
    "post": "20:20",
-   "final": false,
+   "final": true,
    "at": "20:04",
-   "at_final": null,
+   "at_final": "20:15:10",
    "bets": [
     {
      "type": "ワイド",
@@ -105,5 +105,5 @@
    ]
   }
  ],
- "created": "2026-11-29 20:04"
+ "created": "2026-11-29 20:15"
 }
