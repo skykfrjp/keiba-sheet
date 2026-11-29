@@ -5,20 +5,10 @@
    "venue": "佐賀",
    "race_no": 4,
    "post": "17:05",
-   "final": false,
+   "final": true,
    "at": "16:49",
-   "at_final": null,
-   "bets": [
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      4,
-      7
-     ],
-     "yen": 2000
-    }
-   ]
+   "at_final": "17:00:14",
+   "bets": []
   },
   {
    "venue": "金沢",
@@ -40,5 +30,5 @@
    ]
   }
  ],
- "created": "2026-11-29 16:59"
+ "created": "2026-11-29 17:00"
 }
