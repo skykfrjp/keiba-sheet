@@ -1,53 +1,25 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "races": [
   {
-   "venue": "高知",
-   "race_no": 10,
-   "post": "19:45",
-   "final": true,
-   "at": "19:29",
-   "at_final": "19:40:17",
+   "venue": "佐賀",
+   "race_no": 4,
+   "post": "17:05",
+   "final": false,
+   "at": "16:49",
+   "at_final": null,
    "bets": [
     {
      "type": "ワイド",
      "tier": "◎",
      "kumi": [
-      5,
-      10
+      4,
+      7
      ],
      "yen": 2000
     }
    ]
-  },
-  {
-   "venue": "高知",
-   "race_no": 11,
-   "post": "20:20",
-   "final": true,
-   "at": "20:04",
-   "at_final": "20:15:20",
-   "bets": [
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      7,
-      10
-     ],
-     "yen": 1000
-    },
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      3,
-      7
-     ],
-     "yen": 1000
-    }
-   ]
   }
  ],
- "created": "2026-11-28 20:15"
+ "created": "2026-11-29 16:49"
 }
