@@ -70,9 +70,9 @@
    "venue": "佐賀",
    "race_no": 7,
    "post": "18:40",
-   "final": false,
+   "final": true,
    "at": "18:24",
-   "at_final": null,
+   "at_final": "18:35:24",
    "bets": [
     {
      "type": "ワイド",
@@ -86,5 +86,5 @@
    ]
   }
  ],
- "created": "2026-11-29 18:24"
+ "created": "2026-11-29 18:35"
 }
