@@ -1,103 +1,19 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "races": [
   {
-   "venue": "佐賀",
-   "race_no": 4,
-   "post": "17:05",
-   "final": true,
-   "at": "16:49",
-   "at_final": "17:00:14",
-   "bets": []
-  },
-  {
-   "venue": "金沢",
-   "race_no": 7,
-   "post": "17:15",
-   "final": true,
-   "at": "16:59",
-   "at_final": "17:10:17",
+   "venue": "水沢",
+   "race_no": 1,
+   "post": "11:50",
+   "final": false,
+   "at": "11:34",
+   "at_final": null,
    "bets": [
     {
      "type": "ワイド",
      "tier": "◎",
      "kumi": [
-      6,
-      9
-     ],
-     "yen": 1000
-    },
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      6,
-      11
-     ],
-     "yen": 1000
-    }
-   ]
-  },
-  {
-   "venue": "高知",
-   "race_no": 5,
-   "post": "17:20",
-   "final": true,
-   "at": "17:04",
-   "at_final": "17:15:18",
-   "bets": [
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      2,
-      3
-     ],
-     "yen": 1000
-    },
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      2,
-      5
-     ],
-     "yen": 1000
-    }
-   ]
-  },
-  {
-   "venue": "佐賀",
-   "race_no": 7,
-   "post": "18:40",
-   "final": true,
-   "at": "18:24",
-   "at_final": "18:35:24",
-   "bets": [
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      6,
-      7
-     ],
-     "yen": 2000
-    }
-   ]
-  },
-  {
-   "venue": "高知",
-   "race_no": 11,
-   "post": "20:20",
-   "final": true,
-   "at": "20:04",
-   "at_final": "20:15:10",
-   "bets": [
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      9,
+      4,
       10
      ],
      "yen": 2000
@@ -105,5 +21,5 @@
    ]
   }
  ],
- "created": "2026-11-29 20:15"
+ "created": "2026-11-30 11:34"
 }
