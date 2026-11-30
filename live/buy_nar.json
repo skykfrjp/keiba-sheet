@@ -184,9 +184,9 @@
    "venue": "大井",
    "race_no": 11,
    "post": "20:10",
-   "final": false,
+   "final": true,
    "at": "19:55",
-   "at_final": null,
+   "at_final": "20:05:18",
    "bets": [
     {
      "type": "ワイド",
@@ -200,5 +200,5 @@
    ]
   }
  ],
- "created": "2026-11-30 19:55"
+ "created": "2026-11-30 20:05"
 }
