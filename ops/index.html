@@ -18,8 +18,6 @@ p{margin:0}.mut{color:var(--mut);font-size:13px}
 button{font:600 14px var(--f);padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;text-align:left}
 button:active{opacity:.6}button.pri{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 .cmds{display:flex;flex-direction:column;gap:6px}
-.amt{display:grid;grid-template-columns:1fr 8.5em;gap:6px 10px;align-items:center}
-.amt input{font:600 15px var(--num);padding:7px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg);text-align:right;width:100%;box-sizing:border-box}
 nav{display:flex;gap:6px;flex-wrap:wrap}
 </style></head><body>
 <div class="wrap">
@@ -55,38 +53,19 @@ function draw(){const m=document.getElementById('main');m.innerHTML='';if(!S)ret
  const bad=S.jobs.filter(j=>j.st==='ng').map(j=>j.label+'：'+j.note).concat(S.tasks.filter(t=>t.st==='ng').map(t=>'タスク '+t.name+' が失敗（'+t.result+'）')).concat(S.kabu.st==='ng'?['kabuステーション：'+S.kabu.note]:[]).concat((S.checks||[]).map(c=>c.group+'：'+c.msg));
  if(age>45)bad.unshift(`PC から ${Math.round(age)}分 届いていない（PC がスリープ・停止、または管理役 z10 が止まっている）`);
  if(bad.length)w.append($('div','box alert','<h3>要確認</h3>'+bad.map(x=>'<p>'+esc(x)+'</p>').join('')));
- for(const g of ['共通','ボート','競馬','株']){const b=$('div','box',`<h2>${g}</h2>`);
+ for(const g of ['共通','競馬','株']){const b=$('div','box',`<h2>${g}</h2>`);
   S.jobs.filter(j=>j.group===g).forEach(j=>b.append($('div','row',`<span>${esc(j.label)}</span>${chip(j.st,j.st==='ok'?'動いている':j.st==='ng'?'要確認':'—')}${j.st==='ok'?'':`<span class="sub">${esc(j.note)}</span>`}`)));
   if(g==='共通'&&S.w10){const x=S.w10;b.append($('div','row',`<span>死活監視 w10（iPhone）</span>${chip(x.st,x.st==='ok'?'動いている':'—')}<span class="sub">${esc(x.note)}${x.last?'：'+esc(x.last):''}</span>`))}
   if(g==='競馬'&&S.n05){const n=S.n05;b.append($('div','row',`<span>n05 の状態</span>${chip(n.phase==='記録中'?'ok':/停止/.test(n.phase)?'ng':'off',n.phase||'不明')}<span class="sub">n05 が書いた時刻 ${esc(n.updated||'―')}</span>`));
    n.workers.forEach(w=>b.append($('div','row',`<span>${esc(w.name)}</span>${chip(w.alive?'ok':'off',w.alive?'動いている':'止まっている')}<span class="sub">起動 ${w.starts}回${w.last_exit?'・最後に落ちた '+esc(w.last_exit):''}</span>`)))}
   if(g==='株')b.append($('div','row',`<span>kabuステーション</span>${chip(S.kabu.st,S.kabu.st==='ok'?'応答あり':S.kabu.st==='ng'?'応答なし':'時間外')}<span class="sub">${esc(S.kabu.note)}</span>`));
-  if(g==='ボート'){const x=S.boat;b.append($('div','row',`<span>今日の購入</span>${chip(x.stop?'ng':'off',x.stop?'購入停止中':x.bought+'件 '+x.yen.toLocaleString()+'円')}<span class="sub">失敗 ${x.error}件・見送り ${x.skip}件</span>`))}
   const ts=S.tasks.filter(t=>t.group===g);
   if(ts.length){b.append($('h3','','タスク（前回 → 次回）'));ts.forEach(t=>b.append($('div','row',`<span>${esc(t.name.replace(/^kabu\\/,''))}</span>${chip(t.st,t.st==='ok'?(t.note||'成功'):'失敗 '+t.result)}<span class="sub">前回 ${esc(t.last||'まだ')} → 次回 ${esc(t.next||'―')}</span>`)))}
   const ls=S.logs.filter(l=>l.group===g);
   if(ls.length)b.append($('p','mut','ログの最終書き込み：'+ls.map(l=>esc(l.dir)+' '+esc(l.time)).join('、')));
-  if(g==='競馬'&&S.keiba_amount)b.append(amountBox(S.keiba_amount));
   const cs=S.cmds.filter(c=>c.group===g);
   if(cs.length){const d=$('div','cmds');cs.forEach(c=>{const bt=$('button','',esc(c.label));bt.onclick=()=>send(c.c);d.append(bt)});b.append(d)}
   m.append(b)}}
-/* 競馬の自動購入の金額（12/1 追加）。送ると PC（z10）が keiba_local\buy_config.json に書き、n59・n60 が次の購入から使う */
-const AK={'地方':['ワイド1点','ワイド1レース','複勝1点','複勝1レース','1日'],'中央':['1点','1レース','1日']};
-function amountBox(A){const d=$('div','',''),cap=A.caps||{};d.style.cssText='display:flex;flex-direction:column;gap:8px';
- d.append($('h3','','自動購入の金額（円・100円単位。0 にするとその券種は買わない）'));
- for(const kind of ['地方','中央']){const cur=A[kind]||{};const f=$('div','amt','');
-  AK[kind].forEach(k=>{const lim=k==='1日'?cap.day:/1レース$/.test(k)?cap.race:cap.unit;
-   f.append($('span','',esc(kind+' '+k)+`<span class="mut">（今 ${cur[k]==null?'—':cur[k]?Number(cur[k]).toLocaleString()+'円':'買わない'}${lim?'・上限'+Number(lim).toLocaleString():''}）</span>`));
-   const i=$('input','');i.type='number';i.inputMode='numeric';i.step=100;i.min=0;if(lim)i.max=lim;i.value=cur[k]??'';i.dataset.k=k;f.append(i)});
-  const bt=$('button','',esc(kind+'の金額をこの値にする'));
-  bt.onclick=()=>{const ch=[...f.querySelectorAll('input')].filter(i=>i.value!==''&&+i.value!==+(cur[i.dataset.k]??-1));
-   if(!ch.length){document.getElementById('cmdmsg').textContent=kind+'：変わった金額がない';return}
-   const bad=ch.find(i=>+i.value%100||+i.value<0||(i.max&&+i.value>+i.max));
-   if(bad){document.getElementById('cmdmsg').textContent=kind+' '+bad.dataset.k+'：100円単位・上限以内で入れる';return}
-   send('競馬金額 '+kind+' '+ch.map(i=>i.dataset.k+'='+(+i.value)).join(' '))};
-  d.append(f,bt)}
- d.append($('p','mut',(A.file?'設定ファイル（keiba_local\\buy_config.json）の値':'設定ファイルはまだ無い（n59・n60 の中の値）')+'。変えると次の購入から効く（起動し直しは要らない）。上限を超える額は PC 側で受け付けない。'));
- return d}
 async function load(){try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(r.ok){S=await r.json()}else document.getElementById('sub').textContent='状態のファイルがまだない（z10 が最初に上げるのを待つ）'}
  catch(e){document.getElementById('sub').textContent='読み込めなかった（電波?）'}draw()}
 document.getElementById('reload').onclick=load;
