@@ -33,9 +33,9 @@
    "venue": "笠松",
    "race_no": 2,
    "post": "11:00",
-   "final": false,
+   "final": true,
    "at": "10:44",
-   "at_final": null,
+   "at_final": "10:55:20",
    "bets": [
     {
      "type": "ワイド",
@@ -96,5 +96,5 @@
    ]
   }
  ],
- "created": "2026-12-02 10:54"
+ "created": "2026-12-02 10:55"
 }
