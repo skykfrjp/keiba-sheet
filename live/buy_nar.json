@@ -436,27 +436,12 @@
    "venue": "大井",
    "race_no": 7,
    "post": "17:45",
-   "final": false,
+   "final": true,
    "at": "17:30",
-   "at_final": null,
+   "at_final": "17:41:38",
    "note": null,
-   "bets": [
-    {
-     "type": "複勝",
-     "tier": "複",
-     "kumi": [
-      10
-     ],
-     "yen": 1000,
-     "p": 0.628,
-     "ev": 1.067,
-     "odds": [
-      1.7,
-      2.5
-     ]
-    }
-   ]
+   "bets": []
   }
  ],
- "created": "2026-12-03 17:30"
+ "created": "2026-12-03 17:41"
 }
