@@ -114,9 +114,9 @@
    "venue": "園田",
    "race_no": 6,
    "post": "13:10",
-   "final": false,
+   "final": true,
    "at": "12:56",
-   "at_final": null,
+   "at_final": "13:06:44",
    "bets": [
     {
      "type": "ワイド",
@@ -130,5 +130,5 @@
    ]
   }
  ],
- "created": "2026-12-03 12:56"
+ "created": "2026-12-03 13:06"
 }
