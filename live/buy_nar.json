@@ -105,21 +105,11 @@
    "venue": "笠松",
    "race_no": 5,
    "post": "12:30",
-   "final": false,
+   "final": true,
    "at": "12:15",
-   "at_final": null,
-   "bets": [
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      4,
-      11
-     ],
-     "yen": 2000
-    }
-   ]
+   "at_final": "12:26:36",
+   "bets": []
   }
  ],
- "created": "2026-12-03 12:15"
+ "created": "2026-12-03 12:26"
 }
