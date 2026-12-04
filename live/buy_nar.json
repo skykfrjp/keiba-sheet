@@ -173,10 +173,17 @@
    "venue": "笠松",
    "race_no": 8,
    "post": "14:00",
-   "final": false,
+   "final": true,
    "at": "13:45",
-   "at_final": null,
-   "note": null,
+   "at_final": "13:56:40",
+   "note": {
+    "lines": [
+     "◎ 5-9  比1.21  2人気・1人気"
+    ],
+    "otime": "13:55",
+    "cname": "ゆき子と良子のパッパカ杯C5",
+    "tag": ""
+   },
    "bets": [
     {
      "type": "ワイド",
@@ -190,5 +197,5 @@
    ]
   }
  ],
- "created": "2026-12-04 13:45"
+ "created": "2026-12-04 13:56"
 }
