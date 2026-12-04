@@ -355,7 +355,27 @@
      ]
     }
    ]
+  },
+  {
+   "venue": "園田",
+   "race_no": 11,
+   "post": "15:55",
+   "final": false,
+   "at": "15:41",
+   "at_final": null,
+   "note": null,
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      5,
+      11
+     ],
+     "yen": 2000
+    }
+   ]
   }
  ],
- "created": "2026-12-04 15:16"
+ "created": "2026-12-04 15:41"
 }
