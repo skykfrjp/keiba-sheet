@@ -360,10 +360,17 @@
    "venue": "園田",
    "race_no": 11,
    "post": "15:55",
-   "final": false,
+   "final": true,
    "at": "15:41",
-   "at_final": null,
-   "note": null,
+   "at_final": "15:52:03",
+   "note": {
+    "lines": [
+     "◎ 5-11  比1.23  6人気・1人気"
+    ],
+    "otime": "15:49",
+    "cname": "香美町ふるさと納税特別A2B13歳以上",
+    "tag": ""
+   },
    "bets": [
     {
      "type": "ワイド",
@@ -377,5 +384,5 @@
    ]
   }
  ],
- "created": "2026-12-04 15:41"
+ "created": "2026-12-04 15:52"
 }
