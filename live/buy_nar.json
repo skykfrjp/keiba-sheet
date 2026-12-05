@@ -247,7 +247,39 @@
      "yen": 2000
     }
    ]
+  },
+  {
+   "venue": "高知",
+   "race_no": 12,
+   "post": "20:50",
+   "final": false,
+   "final_w": false,
+   "at": "20:36",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      2,
+      6
+     ],
+     "yen": 1000
+    },
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      6,
+      12
+     ],
+     "yen": 1000
+    }
+   ]
   }
  ],
- "created": "2026-12-05 20:16"
+ "created": "2026-12-05 20:36"
 }
