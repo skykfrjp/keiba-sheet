@@ -253,12 +253,19 @@
    "race_no": 12,
    "post": "20:50",
    "final": false,
-   "final_w": false,
+   "final_w": true,
    "at": "20:36",
-   "at_w": null,
+   "at_w": "20:45:04",
    "at_final": null,
    "note": null,
-   "note_w": null,
+   "note_w": {
+    "lines": [
+     "◎ 2-6  比1.35  3人気・4人気",
+     "◎ 6-12  比1.26  4人気・1人気"
+    ],
+    "otime": "20:42",
+    "cname": "ファイナルレースB-4記者選抜"
+   },
    "bets": [
     {
      "type": "ワイド",
@@ -281,5 +288,5 @@
    ]
   }
  ],
- "created": "2026-12-05 20:36"
+ "created": "2026-12-05 20:45"
 }
