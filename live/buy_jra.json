@@ -1,1 +1,1 @@
-{"date":"2026-12-05","races":[{"venue":"阪神","race_no":5,"post":"12:10","final":false,"at":"11:52","at_final":null,"bets":[{"type":"複勝","tier":"◎","kumi":[1],"yen":2000}]}],"created":"2026-12-05 11:52"}
+{"date":"2026-12-05","races":[{"venue":"阪神","race_no":5,"post":"12:10","final":true,"at":"11:52","at_final":"12:03:51","bets":[{"type":"複勝","tier":"◎","kumi":[1],"yen":2000}]}],"created":"2026-12-05 12:03"}
