@@ -1,1 +1,1 @@
-{"date":"2026-12-06","races":[{"venue":"中山","race_no":1,"post":"09:50","final":false,"at":"09:32","at_final":null,"bets":[{"type":"ワイド","tier":"◎","kumi":[5,8],"yen":2000}]}],"created":"2026-12-06 09:32"}
+{"date":"2026-12-06","races":[{"venue":"中山","race_no":1,"post":"09:50","final":true,"at":"09:32","at_final":"09:43:48","bets":[]}],"created":"2026-12-06 09:43"}
