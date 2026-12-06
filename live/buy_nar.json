@@ -5,11 +5,11 @@
    "venue": "高知",
    "race_no": 1,
    "post": "14:55",
-   "final": false,
+   "final": true,
    "final_w": true,
    "at": "14:40",
    "at_w": "14:49:02",
-   "at_final": null,
+   "at_final": "14:52:02",
    "note": null,
    "note_w": null,
    "hist": [
@@ -30,25 +30,17 @@
      "f": [
       9
      ]
+    },
+    {
+     "t": "14:52:02",
+     "s": "final",
+     "ot": "14:48",
+     "w": [],
+     "f": []
     }
    ],
-   "bets": [
-    {
-     "type": "複勝",
-     "tier": "複",
-     "kumi": [
-      9
-     ],
-     "yen": 1000,
-     "p": 0.482,
-     "ev": 1.254,
-     "odds": [
-      2.6,
-      11.4
-     ]
-    }
-   ]
+   "bets": []
   }
  ],
- "created": "2026-12-06 14:49"
+ "created": "2026-12-06 14:52"
 }
