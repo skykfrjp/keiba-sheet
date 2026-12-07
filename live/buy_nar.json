@@ -936,7 +936,46 @@
      ]
     }
    ]
+  },
+  {
+   "venue": "佐賀",
+   "race_no": 5,
+   "post": "16:45",
+   "final": false,
+   "final_w": false,
+   "at": "16:29",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "16:29:11",
+     "s": "pre",
+     "ot": "16:28",
+     "w": [],
+     "f": [
+      3
+     ]
+    }
+   ],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      3
+     ],
+     "yen": 1000,
+     "p": 0.589,
+     "ev": 1.118,
+     "odds": [
+      1.9,
+      3.3
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-07 16:27"
+ "created": "2026-12-07 16:29"
 }
