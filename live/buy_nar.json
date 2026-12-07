@@ -1833,18 +1833,53 @@
    "venue": "名古屋",
    "race_no": 10,
    "post": "19:20",
-   "final": false,
-   "final_w": false,
+   "final": true,
+   "final_w": true,
    "at": "19:05",
-   "at_w": null,
-   "at_final": null,
-   "note": null,
-   "note_w": null,
+   "at_w": "19:15:01",
+   "at_final": "19:17:02",
+   "note": {
+    "lines": [],
+    "otime": "19:12",
+    "cname": "すばる特別B1b",
+    "tag": ""
+   },
+   "note_w": {
+    "lines": [
+     "◎ 10-11  比1.25  2人気・4人気"
+    ],
+    "otime": "19:12",
+    "cname": "すばる特別B1b"
+   },
    "hist": [
     {
      "t": "19:05:09",
      "s": "pre",
      "ot": "19:04",
+     "w": [
+      [
+       10,
+       11
+      ]
+     ],
+     "f": []
+    },
+    {
+     "t": "19:15:01",
+     "s": "wide",
+     "ot": "19:12",
+     "w": [
+      [
+       10,
+       11
+      ]
+     ],
+     "f": []
+    },
+    {
+     "t": "19:17:02",
+     "s": "final",
+     "ot": "19:12",
      "w": [
       [
        10,
@@ -1865,7 +1900,46 @@
      "yen": 2000
     }
    ]
+  },
+  {
+   "venue": "佐賀",
+   "race_no": 10,
+   "post": "19:30",
+   "final": false,
+   "final_w": false,
+   "at": "19:18",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "19:18:02",
+     "s": "pre",
+     "ot": "19:12",
+     "w": [],
+     "f": [
+      9
+     ]
+    }
+   ],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      9
+     ],
+     "yen": 1000,
+     "p": 0.497,
+     "ev": 1.142,
+     "odds": [
+      2.3,
+      3.6
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-07 19:05"
+ "created": "2026-12-07 19:18"
 }
