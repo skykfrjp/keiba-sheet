@@ -785,11 +785,11 @@
    "venue": "船橋",
    "race_no": 4,
    "post": "16:20",
-   "final": false,
-   "final_w": false,
+   "final": true,
+   "final_w": true,
    "at": "16:05",
-   "at_w": null,
-   "at_final": null,
+   "at_w": "16:15:02",
+   "at_final": "16:17:02",
    "note": null,
    "note_w": null,
    "hist": [
@@ -801,25 +801,92 @@
      "f": [
       10
      ]
+    },
+    {
+     "t": "16:15:02",
+     "s": "wide",
+     "ot": "16:12",
+     "w": [],
+     "f": [
+      10
+     ]
+    },
+    {
+     "t": "16:17:02",
+     "s": "final",
+     "ot": "16:12",
+     "w": [],
+     "f": []
+    }
+   ],
+   "bets": []
+  },
+  {
+   "venue": "水沢",
+   "race_no": 11,
+   "post": "16:30",
+   "final": false,
+   "final_w": false,
+   "at": "16:18",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "16:18:03",
+     "s": "pre",
+     "ot": "16:12",
+     "w": [
+      [
+       6,
+       9
+      ],
+      [
+       2,
+       9
+      ]
+     ],
+     "f": [
+      6
+     ]
     }
    ],
    "bets": [
     {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      6,
+      9
+     ],
+     "yen": 1000
+    },
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      2,
+      9
+     ],
+     "yen": 1000
+    },
+    {
      "type": "複勝",
      "tier": "複",
      "kumi": [
-      10
+      6
      ],
      "yen": 1000,
-     "p": 0.705,
-     "ev": 1.058,
+     "p": 0.58,
+     "ev": 1.101,
      "odds": [
-      1.5,
-      2.9
+      1.9,
+      3.1
      ]
     }
    ]
   }
  ],
- "created": "2026-12-07 16:12"
+ "created": "2026-12-07 16:18"
 }
