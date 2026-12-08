@@ -1072,7 +1072,46 @@
      "yen": 2000
     }
    ]
+  },
+  {
+   "venue": "名古屋",
+   "race_no": 9,
+   "post": "18:35",
+   "final": false,
+   "final_w": false,
+   "at": "18:20",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "18:20:12",
+     "s": "pre",
+     "ot": "18:18",
+     "w": [],
+     "f": [
+      8
+     ]
+    }
+   ],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      8
+     ],
+     "yen": 1000,
+     "p": 0.583,
+     "ev": 1.05,
+     "odds": [
+      1.8,
+      3.0
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-08 18:12"
+ "created": "2026-12-08 18:20"
 }
