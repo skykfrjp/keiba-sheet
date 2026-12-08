@@ -801,7 +801,46 @@
     }
    ],
    "bets": []
+  },
+  {
+   "venue": "金沢",
+   "race_no": 6,
+   "post": "17:30",
+   "final": false,
+   "final_w": false,
+   "at": "17:15",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "17:15:10",
+     "s": "pre",
+     "ot": "17:14",
+     "w": [],
+     "f": [
+      6
+     ]
+    }
+   ],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      6
+     ],
+     "yen": 1000,
+     "p": 0.676,
+     "ev": 1.082,
+     "odds": [
+      1.6,
+      11.7
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-08 17:12"
+ "created": "2026-12-08 17:15"
 }
