@@ -514,9 +514,9 @@
    "race_no": 7,
    "post": "13:45",
    "final": false,
-   "final_w": false,
+   "final_w": true,
    "at": "13:30",
-   "at_w": null,
+   "at_w": "13:39:09",
    "at_final": null,
    "note": null,
    "note_w": null,
@@ -534,18 +534,18 @@
      "f": [
       6
      ]
+    },
+    {
+     "t": "13:39:09",
+     "s": "wide",
+     "ot": "13:38",
+     "w": [],
+     "f": [
+      6
+     ]
     }
    ],
    "bets": [
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      2,
-      7
-     ],
-     "yen": 2000
-    },
     {
      "type": "複勝",
      "tier": "複",
@@ -563,5 +563,5 @@
    ]
   }
  ],
- "created": "2026-12-09 13:30"
+ "created": "2026-12-09 13:39"
 }
