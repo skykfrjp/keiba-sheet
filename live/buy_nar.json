@@ -746,7 +746,44 @@
      ]
     }
    ]
+  },
+  {
+   "venue": "船橋",
+   "race_no": 1,
+   "post": "14:40",
+   "final": false,
+   "final_w": false,
+   "at": "14:25",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "14:25:07",
+     "s": "pre",
+     "ot": "14:24",
+     "w": [
+      [
+       5,
+       6
+      ]
+     ],
+     "f": []
+    }
+   ],
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      5,
+      6
+     ],
+     "yen": 2000
+    }
+   ]
   }
  ],
- "created": "2026-12-09 14:20"
+ "created": "2026-12-09 14:25"
 }
