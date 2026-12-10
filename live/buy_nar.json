@@ -302,9 +302,9 @@
    "race_no": 3,
    "post": "15:45",
    "final": false,
-   "final_w": false,
+   "final_w": true,
    "at": "15:30",
-   "at_w": null,
+   "at_w": "15:39:11",
    "at_final": null,
    "note": null,
    "note_w": null,
@@ -320,20 +320,56 @@
       ]
      ],
      "f": []
+    },
+    {
+     "t": "15:39:11",
+     "s": "wide",
+     "ot": "15:38",
+     "w": [],
+     "f": []
+    }
+   ],
+   "bets": []
+  },
+  {
+   "venue": "名古屋",
+   "race_no": 4,
+   "post": "15:55",
+   "final": false,
+   "final_w": false,
+   "at": "15:39",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "15:39:11",
+     "s": "pre",
+     "ot": "15:38",
+     "w": [],
+     "f": [
+      7
+     ]
     }
    ],
    "bets": [
     {
-     "type": "ワイド",
-     "tier": "◎",
+     "type": "複勝",
+     "tier": "複",
      "kumi": [
-      4,
-      6
+      7
      ],
-     "yen": 3000
+     "yen": 0,
+     "p": 0.401,
+     "ev": 1.083,
+     "odds": [
+      2.7,
+      4.6
+     ]
     }
    ]
   }
  ],
- "created": "2026-12-10 15:30"
+ "created": "2026-12-10 15:39"
 }
