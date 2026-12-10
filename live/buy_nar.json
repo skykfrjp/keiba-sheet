@@ -1279,17 +1279,37 @@
    "race_no": 12,
    "post": "20:50",
    "final": false,
-   "final_w": false,
+   "final_w": true,
    "at": "20:35",
-   "at_w": null,
+   "at_w": "20:45:01",
    "at_final": null,
    "note": null,
-   "note_w": null,
+   "note_w": {
+    "lines": [
+     "◎ 10-12  比1.35  5人気・2人気"
+    ],
+    "otime": "20:42",
+    "cname": "2026JockeysFestival(7th)C2選抜馬"
+   },
    "hist": [
     {
      "t": "20:35:04",
      "s": "pre",
      "ot": "20:34",
+     "w": [
+      [
+       10,
+       12
+      ]
+     ],
+     "f": [
+      10
+     ]
+    },
+    {
+     "t": "20:45:01",
+     "s": "wide",
+     "ot": "20:42",
      "w": [
       [
        10,
@@ -1328,5 +1348,5 @@
    ]
   }
  ],
- "created": "2026-12-10 20:35"
+ "created": "2026-12-10 20:45"
 }
