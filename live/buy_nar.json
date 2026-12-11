@@ -806,9 +806,9 @@
    "race_no": 6,
    "post": "15:05",
    "final": false,
-   "final_w": false,
+   "final_w": true,
    "at": "14:49",
-   "at_w": null,
+   "at_w": "14:59:06",
    "at_final": null,
    "note": null,
    "note_w": null,
@@ -817,6 +817,16 @@
      "t": "14:49:08",
      "s": "pre",
      "ot": "14:48",
+     "w": [],
+     "f": [
+      7,
+      3
+     ]
+    },
+    {
+     "t": "14:59:06",
+     "s": "wide",
+     "ot": "14:58",
      "w": [],
      "f": [
       7,
@@ -854,7 +864,46 @@
      ]
     }
    ]
+  },
+  {
+   "venue": "船橋",
+   "race_no": 2,
+   "post": "15:15",
+   "final": false,
+   "final_w": false,
+   "at": "14:59",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "14:59:06",
+     "s": "pre",
+     "ot": "14:58",
+     "w": [],
+     "f": [
+      7
+     ]
+    }
+   ],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      7
+     ],
+     "yen": 1000,
+     "p": 0.248,
+     "ev": 1.065,
+     "odds": [
+      4.3,
+      8.4
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-11 14:52"
+ "created": "2026-12-11 14:59"
 }
