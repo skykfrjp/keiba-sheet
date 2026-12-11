@@ -1515,9 +1515,9 @@
    "race_no": 9,
    "post": "16:55",
    "final": false,
-   "final_w": false,
+   "final_w": true,
    "at": "16:40",
-   "at_w": null,
+   "at_w": "16:49:05",
    "at_final": null,
    "note": null,
    "note_w": null,
@@ -1526,6 +1526,16 @@
      "t": "16:40:08",
      "s": "pre",
      "ot": "16:38",
+     "w": [],
+     "f": [
+      9,
+      1
+     ]
+    },
+    {
+     "t": "16:49:05",
+     "s": "wide",
+     "ot": "16:48",
      "w": [],
      "f": [
       9,
@@ -1563,7 +1573,44 @@
      ]
     }
    ]
+  },
+  {
+   "venue": "金沢",
+   "race_no": 5,
+   "post": "17:05",
+   "final": false,
+   "final_w": false,
+   "at": "16:49",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "16:49:05",
+     "s": "pre",
+     "ot": "16:48",
+     "w": [
+      [
+       3,
+       5
+      ]
+     ],
+     "f": []
+    }
+   ],
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      3,
+      5
+     ],
+     "yen": 3000
+    }
+   ]
   }
  ],
- "created": "2026-12-11 16:47"
+ "created": "2026-12-11 16:49"
 }
