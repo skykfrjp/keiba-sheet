@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>12月11日（金）のレース一覧</title>
+<title>12月12日（土）のレース一覧</title>
 <style>
 :root{--bg:#f6f6f4;--card:#fff;--fg:#1d1d1f;--sub:#6e6e73;--line:#e3e3e0;--done:#b8b8b8;--next:#1f6feb;--nextbg:#e8f0fe;--jra:#2e7d32;--nar:#8a5a00;--maru:#c62828}
 @media (prefers-color-scheme:dark){:root{--bg:#141414;--card:#1e1e1e;--fg:#ececec;--sub:#9a9a9a;--line:#2e2e2e;--done:#5c5c5c;--next:#7aa7ff;--nextbg:#1b2840;--jra:#81c784;--nar:#e0b060;--maru:#ff6b6b}}
@@ -38,16 +38,21 @@ details.about{font-size:12px;color:var(--sub);margin:0 0 10px}details.about summ
 .stale{background:#fff3cd;color:#664d03;border-radius:8px;padding:8px 10px;font-size:13px;margin-bottom:10px}
 @media (prefers-color-scheme:dark){.stale{background:#3a3000;color:#ffe08a}}
 </style></head><body><main>
-<h1>12月11日（金）のレース一覧</h1>
-<details class="about"><summary>このページについて</summary>発走時刻は朝の予想シートのもの（途中の変更は入っていない）。発走時刻を過ぎたレースはグレー、次のレースは青。買い目は n09（地方：ワイド◎・複勝）・k47（中央）の判定。「ワ」はワイド、「複」は複勝。「判定の流れ」は、予告 → 確定（判定で増えた・消えた買い目）→ 結果。消えた買い目は、結果が出たら「買っていれば」どうだったかも出す。収支は実際に買った記録（地方 n59・中央 n60）から。記録が届いていないときは確定した買い目と金額で計算。</details>
+<h1>12月12日（土）のレース一覧</h1>
+<details class="about"><summary>このページについて</summary>発走時刻は朝の予想シートのもの（途中の変更は入っていない）。発走時刻を過ぎたレースはグレー、次のレースは青。買い目は n09（地方：ワイド◎と複勝の予定）・k47（中央）の判定。地方の複勝は、発走2.8分前に n59 が楽天のオッズで最終判定して買う（12/10〜。「複勝最終」）。「ワ」はワイド、「複」は複勝。「判定の流れ」は、予告 → 確定（判定で増えた・消えた買い目）→ 複勝最終 → 結果。消えた・直前で見送った買い目は、結果が出たら「買っていれば」どうだったかも出す。収支は実際に買った記録（地方 n59・中央 n60）だけから（12/11〜。n09 の確定に無くても n59 が買った分を含む）。記録が届いていないときは確定した買い目と金額で計算。</details>
 <div id="stale"></div><div id="sum"></div>
 <h2 id="flow-h" hidden>判定の流れ</h2><div id="flow" class="flow" hidden></div>
 <h2>場ごと</h2><div id="venues"></div>
 <h2>発走時刻の順</h2><table id="rows"></table>
 </main>
 <script>
-const D={"date": "2026-12-11", "venues": [{"fn": "20261211_sonoda.html", "ven": "園田", "jra": false, "races": [[1, "10:40"], [2, "11:10"], [3, "11:40"], [4, "12:10"], [5, "12:40"], [6, "13:10"], [7, "13:45"], [8, "14:20"], [9, "14:55"], [10, "15:30"], [11, "16:05"], [12, "16:40"]]}, {"fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false, "races": [[1, "12:25"], [2, "12:55"], [3, "13:25"], [4, "14:00"], [5, "14:30"], [6, "15:05"], [7, "15:40"], [8, "16:15"], [9, "16:55"], [10, "17:30"], [11, "18:05"], [12, "18:40"]]}, {"fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false, "races": [[1, "14:40"], [2, "15:20"], [3, "15:55"], [4, "16:30"], [5, "17:05"], [6, "17:40"], [7, "18:15"], [8, "18:50"], [9, "19:25"], [10, "20:00"], [11, "20:35"]]}, {"fn": "20261211_funabashi.html", "ven": "船橋", "jra": false, "races": [[1, "14:45"], [2, "15:15"], [3, "15:45"], [4, "16:20"], [5, "16:50"], [6, "17:20"], [7, "17:55"], [8, "18:30"], [9, "19:05"], [10, "19:40"], [11, "20:15"], [12, "20:50"]]}], "rows": [{"R": 1, "post": "10:40", "name": "C3三3歳以上", "n": 10, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 2, "post": "11:10", "name": "C2三3歳以上", "n": 8, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 3, "post": "11:40", "name": "C2二3歳以上", "n": 8, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 4, "post": "12:10", "name": "レグルス賞C3二3歳以上", "n": 10, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 1, "post": "12:25", "name": "C5組", "n": 10, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 5, "post": "12:40", "name": "プレアデス賞C23歳以上特別", "n": 10, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 2, "post": "12:55", "name": "C4組", "n": 11, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 6, "post": "13:10", "name": "2歳未勝利", "n": 12, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 3, "post": "13:25", "name": "ゆうとるるか結婚おめでとう2歳4", "n": 12, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 7, "post": "13:45", "name": "C33歳以上", "n": 12, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 4, "post": "14:00", "name": "2歳3組", "n": 12, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 8, "post": "14:20", "name": "C3一3歳以上", "n": 10, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 5, "post": "14:30", "name": "C3組", "n": 11, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 1, "post": "14:40", "name": "松尾幸治様社長賞受賞記念杯C2九", "n": 8, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 1, "post": "14:45", "name": "3歳四", "n": 11, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 9, "post": "14:55", "name": "C2一3歳以上", "n": 9, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 6, "post": "15:05", "name": "B12組", "n": 12, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 2, "post": "15:15", "name": "カトレアデビュー2歳新馬ウ", "n": 9, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 2, "post": "15:20", "name": "C2八", "n": 7, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 10, "post": "15:30", "name": "クリスマスローズ賞C1一3歳以上特別", "n": 10, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 7, "post": "15:40", "name": "西枇杷島特別C1c", "n": 11, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 3, "post": "15:45", "name": "カトレアデビュー2歳新馬ア", "n": 8, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 3, "post": "15:55", "name": "C2七", "n": 8, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 11, "post": "16:05", "name": "近畿畜産特別AB3歳以上", "n": 11, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 8, "post": "16:15", "name": "年の瀬の運試し!第4回中京競馬B11", "n": 12, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 4, "post": "16:20", "name": "カトレアデビュー2歳新馬イ", "n": 9, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 4, "post": "16:30", "name": "C2六", "n": 7, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 12, "post": "16:40", "name": "アネモネ賞C1二3歳以上特別", "n": 10, "fn": "20261211_sonoda.html", "ven": "園田", "jra": false}, {"R": 5, "post": "16:50", "name": "浦安賞C3一", "n": 10, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 9, "post": "16:55", "name": "B10組", "n": 12, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 5, "post": "17:05", "name": "C2五", "n": 7, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 6, "post": "17:20", "name": "C2七八九ア", "n": 13, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 10, "post": "17:30", "name": "清須大空特別C1b", "n": 11, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 6, "post": "17:40", "name": "C2四", "n": 8, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 7, "post": "17:55", "name": "がんばろう千葉!千葉の野菜応援賞C2七八九ウ", "n": 12, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 11, "post": "18:05", "name": "尾張お市の方特別(牝馬)C1a", "n": 11, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 7, "post": "18:15", "name": "C2三", "n": 8, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 8, "post": "18:30", "name": "馬い!熊本菊池水田生ごぼう記念C2七八九イ", "n": 12, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 12, "post": "18:40", "name": "金シャチ最終戦C", "n": 12, "fn": "20261211_nagoya.html", "ven": "名古屋", "jra": false}, {"R": 8, "post": "18:50", "name": "C2二", "n": 10, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 9, "post": "19:05", "name": "クリスマスブッシュスプリントA2B1選抜馬", "n": 10, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 9, "post": "19:25", "name": "ポインセチア特別B1一", "n": 12, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 10, "post": "19:40", "name": "ツグミ賞C1一", "n": 14, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 10, "post": "20:00", "name": "金沢競馬は楽天競馬で投票!特別A2a", "n": 9, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 11, "post": "20:15", "name": "冬の大三角特別B1二B2一", "n": 11, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}, {"R": 11, "post": "20:35", "name": "B1二", "n": 11, "fn": "20261211_kanazawa.html", "ven": "金沢", "jra": false}, {"R": 12, "post": "20:50", "name": "春待月特別B2二", "n": 14, "fn": "20261211_funabashi.html", "ven": "船橋", "jra": false}]};
-let maru={}, res={}, bought={nar:null,jra:null};
+const D={"date": "2026-12-12", "venues": [{"fn": "20261212_hanshin.html", "ven": "阪神", "jra": true, "races": [[1, "09:45"], [2, "10:15"], [3, "10:45"], [5, "12:05"], [6, "12:35"], [7, "13:05"], [8, "13:35"], [9, "14:05"], [10, "14:40"], [11, "15:15"], [12, "16:00"]]}, {"fn": "20261212_nakayama.html", "ven": "中山", "jra": true, "races": [[1, "09:55"], [2, "10:25"], [3, "10:55"], [4, "11:25"], [5, "12:15"], [6, "12:45"], [7, "13:15"], [8, "13:45"], [9, "14:15"], [10, "14:50"], [11, "15:30"], [12, "16:15"]]}, {"fn": "20261212_chukyo.html", "ven": "中京", "jra": true, "races": [[1, "10:05"], [2, "10:35"], [3, "11:05"], [4, "11:35"], [5, "12:25"], [6, "12:55"], [7, "13:25"], [8, "13:55"], [9, "14:25"], [10, "15:00"], [11, "15:45"], [12, "16:25"]]}, {"fn": "20261212_saga.html", "ven": "佐賀", "jra": false, "races": [[1, "14:45"], [2, "15:20"], [3, "15:55"], [4, "16:25"], [5, "17:00"], [6, "17:35"], [7, "18:05"], [8, "18:35"], [9, "19:05"], [10, "19:35"], [11, "20:10"], [12, "20:40"]]}, {"fn": "20261212_kochi.html", "ven": "高知", "jra": false, "races": [[1, "14:55"], [2, "15:35"], [3, "16:05"], [4, "16:35"], [5, "17:10"], [6, "17:45"], [7, "18:15"], [8, "18:45"], [9, "19:15"], [10, "19:45"], [11, "20:20"], [12, "20:50"]]}], "rows": [{"R": 1, "post": "09:45", "name": "", "n": 14, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 1, "post": "09:55", "name": "", "n": 16, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 1, "post": "10:05", "name": "", "n": 14, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 2, "post": "10:15", "name": "", "n": 18, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 2, "post": "10:25", "name": "", "n": 16, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 2, "post": "10:35", "name": "", "n": 13, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 3, "post": "10:45", "name": "", "n": 11, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 3, "post": "10:55", "name": "", "n": 14, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 3, "post": "11:05", "name": "", "n": 11, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 4, "post": "11:25", "name": "", "n": 18, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 4, "post": "11:35", "name": "", "n": 16, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 5, "post": "12:05", "name": "", "n": 15, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 5, "post": "12:15", "name": "", "n": 16, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 5, "post": "12:25", "name": "", "n": 11, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 6, "post": "12:35", "name": "", "n": 10, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 6, "post": "12:45", "name": "", "n": 9, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 6, "post": "12:55", "name": "", "n": 12, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 7, "post": "13:05", "name": "", "n": 13, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 7, "post": "13:15", "name": "", "n": 16, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 7, "post": "13:25", "name": "", "n": 18, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 8, "post": "13:35", "name": "", "n": 11, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 8, "post": "13:45", "name": "", "n": 12, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 8, "post": "13:55", "name": "", "n": 7, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 9, "post": "14:05", "name": "", "n": 11, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 9, "post": "14:15", "name": "", "n": 10, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 9, "post": "14:25", "name": "", "n": 11, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 10, "post": "14:40", "name": "", "n": 10, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 1, "post": "14:45", "name": "2歳-8組", "n": 10, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 10, "post": "14:50", "name": "", "n": 14, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 1, "post": "14:55", "name": "2歳-3", "n": 10, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 10, "post": "15:00", "name": "", "n": 13, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 11, "post": "15:15", "name": "", "n": 16, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 2, "post": "15:20", "name": "2歳-6組", "n": 7, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 11, "post": "15:30", "name": "", "n": 16, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 2, "post": "15:35", "name": "2歳-2", "n": 9, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 11, "post": "15:45", "name": "", "n": 18, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 3, "post": "15:55", "name": "C2-5組", "n": 10, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 12, "post": "16:00", "name": "", "n": 9, "fn": "20261212_hanshin.html", "ven": "阪神", "jra": true}, {"R": 3, "post": "16:05", "name": "C3-5", "n": 11, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 12, "post": "16:15", "name": "", "n": 16, "fn": "20261212_nakayama.html", "ven": "中山", "jra": true}, {"R": 12, "post": "16:25", "name": "", "n": 16, "fn": "20261212_chukyo.html", "ven": "中京", "jra": true}, {"R": 4, "post": "16:25", "name": "C2-4組", "n": 10, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 4, "post": "16:35", "name": "C3-4", "n": 11, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 5, "post": "17:00", "name": "由布岳(ゆふだけ)賞A1・A2", "n": 7, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 5, "post": "17:10", "name": "C3-3", "n": 11, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 6, "post": "17:35", "name": "アンドロメダ座特選C2", "n": 12, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 6, "post": "17:45", "name": "C1-6", "n": 11, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 7, "post": "18:05", "name": "C2-3組", "n": 10, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 7, "post": "18:15", "name": "C1-5", "n": 9, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 8, "post": "18:35", "name": "C1-10組", "n": 12, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 8, "post": "18:45", "name": "C1-4", "n": 11, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 9, "post": "19:05", "name": "AIパッカル賞C1-9組", "n": 11, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 9, "post": "19:15", "name": "C2-3", "n": 11, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 10, "post": "19:35", "name": "AIさがのうまこ賞B-4組", "n": 9, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 10, "post": "19:45", "name": "C2-2", "n": 11, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 11, "post": "20:10", "name": "漢字の日賞A1・A2", "n": 9, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 11, "post": "20:20", "name": "年の瀬特別C2-1選抜馬", "n": 11, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}, {"R": 12, "post": "20:40", "name": "SAGAリベFEVER14C2-6組", "n": 14, "fn": "20261212_saga.html", "ven": "佐賀", "jra": false}, {"R": 12, "post": "20:50", "name": "ファイナルレースC3-6記者選抜", "n": 12, "fn": "20261212_kochi.html", "ven": "高知", "jra": false}]};
+let maru={}, res={}, bought={nar:null,jra:null}, rkm={};   /* rkm：12/11 n59 の複勝の最終判定（楽天の直前オッズ） */
+const boughtOf=k=>(bought.nar&&bought.nar[k])||(bought.jra&&bought.jra[k])||null;
+const rkOK=k=>!!rkm[k]&&rkm[k].ok!==false;
+/* n09 の確定に複勝しか無く、n59 が楽天の直前オッズで判定して買わなかった＝「直前で見送り」（買えなかったのではない） */
+const skipped=k=>{const m=maru[k];return !!m&&!m.jra&&rkOK(k)&&m.bets.length>0&&m.bets.every(b=>b.type==='複勝')};
+const betTxtB=bs=>(bs||[]).map(b=>b.type==='複勝'?'複'+b.kumi[0]:'ワ'+b.kumi.join('-')).join(' ');
 function now(){return new Date()}
 function at(p){const [h,m]=p.split(':').map(Number);const d=new Date(D.date+'T00:00:00');d.setHours(h,m,0,0);return d}
 function key(v,r){return v+'|'+r}
@@ -74,14 +79,18 @@ function draw(){
   }
   document.getElementById('rows').innerHTML=rows;
   let n=0,cost=0,ret=0,wait=0,hit=0;
-  let miss=0;const by={};
-  for(const k in maru){const m=maru[k];if(!m.final||!m.bets.length)continue;const p=pl(k);if(!p){wait++;continue}if(p.none){miss++;continue}n++;cost+=p.cost;ret+=p.ret;if(p.ret>0)hit++;
+  let miss=0,skip=0;const by={};
+  /* 12/11：実際に買ったレースはすべて数える（n09 の確定に無くても、n59 が楽天のオッズで判定して買った分） */
+  const keys=new Set(Object.keys(maru).concat(Object.keys(bought.nar||{}),Object.keys(bought.jra||{})));
+  for(const k of keys){const m=maru[k],g=boughtOf(k);if(!(g&&g.length)&&!(m&&m.final&&m.bets.length))continue;const p=pl(k);if(!p){wait++;continue}
+    if(p.none){if(skipped(k))skip++;else miss++;continue}n++;cost+=p.cost;ret+=p.ret;if(p.ret>0)hit++;
     for(const t in p.by){const x=by[t]=by[t]||{cost:0,ret:0,n:0,hit:0};x.cost+=p.by[t].cost;x.ret+=p.by[t].ret;x.n++;if(p.by[t].ret>0)x.hit++}}
   const yen=v=>(v>=0?'+':'−')+Math.abs(v).toLocaleString()+'円';
   const each=Object.keys(by).length>1?'<br>'+['ワイド','複勝'].filter(t=>by[t]).map(t=>{const x=by[t];return t+' <span class="'+(x.ret>=x.cost?'pl':'mi')+'">'+yen(x.ret-x.cost)+'</span>（'+x.n+'レース・的中'+x.hit+'・回収率'+Math.round(x.ret/x.cost*100)+'%）'}).join('　'):'';
-  document.getElementById('sum').innerHTML=(n||wait)?'<div class="sum">今日の買い目（確定したもの）　'+(n?'<b class="'+(ret>=cost?'pl':'mi')+'">'+yen(ret-cost)+'</b>　'+n+'レース（的中 '+hit+'）・投資 '+cost.toLocaleString()+'円・払戻 '+ret.toLocaleString()+'円・回収率 '+Math.round(ret/cost*100)+'%':'')+(wait?'　結果待ち '+wait+'レース':'')+(miss?'　買えなかった '+miss+'レース':'')+each+'<br><span class="res">'+(bought.nar||bought.jra?'実際に買った記録から計算'+(bought.jra?'':'（中央は確定した買い目と金額で計算）'):'確定した買い目と金額で計算（実際の購入記録がまだ届いていない）')+'</span></div>':'';
+  document.getElementById('sum').innerHTML=(n||wait)?'<div class="sum">今日の購入（実際に買った分）　'+(n?'<b class="'+(ret>=cost?'pl':'mi')+'">'+yen(ret-cost)+'</b>　'+n+'レース（的中 '+hit+'）・投資 '+cost.toLocaleString()+'円・払戻 '+ret.toLocaleString()+'円・回収率 '+Math.round(ret/cost*100)+'%':'')+(wait?'　結果待ち '+wait+'レース':'')+(miss?'　買えなかった '+miss+'レース':'')+(skip?'　直前で見送り '+skip+'レース':'')+each+'<br><span class="res">'+(bought.nar||bought.jra?'実際に買った記録から計算'+(bought.jra?'':'（中央は確定した買い目と金額で計算）'):'確定した買い目と金額で計算（実際の購入記録がまだ届いていない）')+'</span></div>':'';
 }
-function betsOf(k){const m=maru[k];if(!m||!m.final||!m.bets.length)return null;
+function betsOf(k){const m=maru[k],g=boughtOf(k);if(g&&g.length)return g;   /* 12/11：実際に買った記録を先に（n09 の確定に無くても） */
+  if(!m||!m.final||!m.bets.length)return null;
   const src=m.jra?bought.jra:bought.nar;     /* 実際に買った記録があれば、そちらを使う（買えなかったレースは0円）。12/6 から中央も */
   if(src)return src[k]||[];
   return m.bets}
@@ -90,26 +99,30 @@ const tkn=b=>(b.type==='複勝'?'複':'ワ')+b.kumi.join('-');
 function payOfT(r,t){if(!r)return 0;return (t[0]==='複'?(r.fuku||{})[t.slice(1)]:(r.wide||{})[t.slice(1)])||0}
 function drawFlow(t){
   const L=[];
-  for(const x of D.rows){const k=key(x.ven,x.R),m=maru[k];if(!m||!(m.bets.length||m.hist.length))continue;
+  for(const x of D.rows){const k=key(x.ven,x.R),m0=maru[k],g0=boughtOf(k);if(!(m0&&(m0.bets.length||m0.hist.length))&&!(g0&&g0.length))continue;
+    const m=m0||{bets:[],hist:[],final:true,fw:false,jra:false,s:''};
     const H=m.hist,last=s=>H.filter(y=>y.s===s).slice(-1)[0],pre=last('pre'),wd=last('wide');
     const toks=y=>(y?(y.w||[]).map(p=>'ワ'+[...p].sort((a,c)=>a-c).join('-')).concat((y.f||[]).map(u=>'複'+u)):[]);
     const now=m.bets.map(tkn),fixedW=m.final||m.fw;
     const preT=pre?toks(pre):(!H.length&&!m.final?now:[]);
     const seen=[...new Set(preT.concat(toks(wd)))];
     const isFixed=z=>z[0]==='ワ'?fixedW:m.final;
-    const gone=seen.filter(z=>!now.includes(z)&&isFixed(z)),added=now.filter(z=>isFixed(z)&&preT.length&&!preT.includes(z));
-    const r=res[k],p=pl(k),mine=betsOf(k);
+    const mine=betsOf(k),own0=(mine||[]).map(tkn);
+    const gone=seen.filter(z=>!now.includes(z)&&isFixed(z)&&!own0.includes(z)),added=now.filter(z=>isFixed(z)&&preT.length&&!preT.includes(z));
+    const r=res[k],p=pl(k);
     let right='';
     if(p&&!p.none){const d=p.ret-p.cost;right=`<span class="st ${d>=0?'pl':'mi'}">${d>=0?'+':'−'}${Math.abs(d).toLocaleString()}円</span>`}
-    else if(p&&p.none)right='<span class="st mi">買えず</span>';
+    else if(!p&&g0&&g0.length)right='<span class="st">購入済</span>';
+    else if(p&&p.none)right=skipped(k)?'<span class="st" style="color:var(--sub)">直前で見送り</span>':'<span class="st mi">買えず</span>';
     else if(m.final&&!now.length)right='<span class="st" style="color:var(--sub)">見送り</span>';
     else if(m.final||m.fw)right='<span class="st">確定</span>';
     else right='<span class="st pre">予告</span>';
-    let l1='<span class="k">予告</span>'+(preT.length?preT.join('・'):(H.length||!m.final?'なし':'<span style="color:var(--sub)">記録なし</span>'));
-    if(m.final||m.fw){l1+='　→　<span class="k">確定</span>'+(now.filter(isFixed).map(z=>added.includes(z)?'<b>＋'+z+'</b>':z).join('・')||'なし')+(gone.length?'　<span class="x">'+gone.join('・')+'</span> 消えた':'')}
+    let l1='<span class="k">予告</span>'+(preT.length?preT.join('・'):(!m0||H.length||!m.final?'なし':'<span style="color:var(--sub)">記録なし</span>'));
+    if(m0&&(m.final||m.fw)){l1+='　→　<span class="k">確定</span>'+(now.filter(isFixed).map(z=>added.includes(z)?'<b>＋'+z+'</b>':z).join('・')||'なし')+(gone.length?'　<span class="x">'+gone.join('・')+'</span> 消えた':'')}
+    if(!m.jra&&rkm[k]){const rk=rkm[k];l1+='　→　<span class="k">複勝最終</span>'+(rk.ok===false?'楽天が読めず判定なし':((rk.pick||[]).map(u=>'複'+u).join('・')||'見送り'))}   /* 12/11：楽天の直前オッズ */
     let l2='';
     if(r){const own=(mine||[]).map(tkn);
-      const a=now.filter(isFixed).map(z=>{const y=payOfT(r,z);const b=!mine||own.includes(z);return z+(b?'':'（買えず）')+' '+(y?'<span class="pl">的中'+y+'円</span>':'外れ')});
+      const a=[...new Set(now.filter(isFixed).concat(own))].map(z=>{const y=payOfT(r,z);const b=!mine||own.includes(z);return z+(b?'':(skipped(k)||(z[0]==='複'&&rkOK(k))?'（直前で見送り）':'（買えず）'))+' '+(y?'<span class="pl">的中'+y+'円</span>':'外れ')});
       const g=gone.map(z=>{const y=payOfT(r,z);return '消えた'+z+' '+(y?'<span class="mi">買っていれば的中'+y+'円</span>':'外れ（消えて正解）')});
       l2='<div class="l"><span class="k">結果</span>'+r.top.join('-')+(a.concat(g).length?'　'+a.concat(g).join('　'):'')+'</div>'}
     L.push(`<a class="fr" href="${x.fn}#R${x.R}"><div class="h"><span><span class="t">${x.post}</span><b>${x.ven}${x.R}R</b></span>${right}</div><div class="l">${l1}</div>${l2}</a>`)}
@@ -120,8 +133,12 @@ function pl(k){const bs=betsOf(k),r=res[k];if(!bs||!r)return null;let cost=0,ret
     const pay=t==='複勝'?(r.fuku||{})[b.kumi[0]]:(r.wide||{})[b.kumi[0]+'-'+b.kumi[1]],y=Math.round((pay||0)*b.yen/100);ret+=y;x.ret+=y}
   return {cost,ret,none:!bs.length,by}}
 function betTxt(m){return (m.bets||[]).map(b=>b.type==='複勝'?'複'+b.kumi[0]:'ワ'+b.kumi.join('-')).join(' ')}   /* 12/1：結果が出ても買い目を出す */
-function cell(k,m){if(!m)return '';const p=pl(k);if(!p)return m.s;const bt=m.bets&&m.bets.length?'<span class="res">'+betTxt(m)+'</span><br>':'';
-  if(p.none)return bt+'<span class="res">買えず</span>';
+function cell(k,m){const g=boughtOf(k);if(!m&&!(g&&g.length))return '';const p=pl(k);
+  if(!p){if(g&&g.length)return '<span class="res">'+betTxtB(g)+'</span>購入済';
+    if(m&&!m.jra&&rkOK(k)&&m.bets.length&&m.bets.every(b=>b.type==='複勝'))return (rkm[k].pick||[]).length?'複'+rkm[k].pick.join('・'):'<span class="res">直前で見送り</span>';
+    return m?m.s:''}
+  const bt=(g&&g.length)?'<span class="res">'+betTxtB(g)+'</span><br>':(m&&m.bets&&m.bets.length?'<span class="res">'+betTxt(m)+'</span><br>':'');
+  if(p.none)return bt+'<span class="res">'+(skipped(k)?'直前で見送り':'買えず')+'</span>';
   const df=p.ret-p.cost;return bt+(p.ret>0?'<span class="'+(df>=0?'pl':'mi')+'">的中 '+(df>=0?'+':'−')+Math.abs(df).toLocaleString()+'</span>':'<span class="mi">外れ −'+p.cost.toLocaleString()+'</span>')}
 async function loadMaru(){
   const m={};
@@ -152,6 +169,10 @@ async function loadBought(){
     }catch(e){}
   }
 }
+async function loadRk(){   /* 12/11：n59 の複勝の最終判定（楽天の直前オッズ） */
+  try{const j=await (await fetch('live/rk_odds_nar.json?t='+Date.now(),{cache:'no-store'})).json();
+    if(j.date!==D.date)return;const m={};for(const r of j.races||[])m[key(r.venue,r.race_no)]=r;rkm=m}catch(e){}
+}
 async function loadRes(){
   const m={};
   for(const f of ['live/results_nar.json','live/results_jra.json']){
@@ -164,6 +185,6 @@ async function loadRes(){
   }
   res=m;
 }
-draw();Promise.all([loadMaru(),loadRes(),loadBought()]).then(draw);
-setInterval(draw,30000);setInterval(()=>Promise.all([loadMaru(),loadRes(),loadBought()]).then(draw),120000);
+draw();Promise.all([loadMaru(),loadRes(),loadBought(),loadRk()]).then(draw);
+setInterval(draw,30000);setInterval(()=>Promise.all([loadMaru(),loadRes(),loadBought(),loadRk()]).then(draw),60000);
 </script></body></html>
