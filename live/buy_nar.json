@@ -329,9 +329,9 @@
    "race_no": 4,
    "post": "16:25",
    "final": false,
-   "final_w": false,
+   "final_w": true,
    "at": "16:10",
-   "at_w": null,
+   "at_w": "16:19:02",
    "at_final": null,
    "note": null,
    "note_w": null,
@@ -340,6 +340,15 @@
      "t": "16:10:06",
      "s": "pre",
      "ot": "16:08",
+     "w": [],
+     "f": [
+      1
+     ]
+    },
+    {
+     "t": "16:19:02",
+     "s": "wide",
+     "ot": "16:18",
      "w": [],
      "f": [
       1
@@ -362,7 +371,46 @@
      ]
     }
    ]
+  },
+  {
+   "venue": "高知",
+   "race_no": 4,
+   "post": "16:35",
+   "final": false,
+   "final_w": false,
+   "at": "16:19",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "16:19:02",
+     "s": "pre",
+     "ot": "16:18",
+     "w": [],
+     "f": [
+      5
+     ]
+    }
+   ],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      5
+     ],
+     "yen": 1000,
+     "p": 0.755,
+     "ev": 3.474,
+     "odds": [
+      4.6,
+      6.9
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-12 16:10"
+ "created": "2026-12-12 16:19"
 }
