@@ -827,17 +827,37 @@
    "race_no": 8,
    "post": "18:35",
    "final": false,
-   "final_w": false,
+   "final_w": true,
    "at": "18:20",
-   "at_w": null,
+   "at_w": "18:29:09",
    "at_final": null,
    "note": null,
-   "note_w": null,
+   "note_w": {
+    "lines": [
+     "◎ 5-11  比1.22  2人気・3人気"
+    ],
+    "otime": "18:28",
+    "cname": "C1-10組"
+   },
    "hist": [
     {
      "t": "18:20:08",
      "s": "pre",
      "ot": "18:18",
+     "w": [
+      [
+       5,
+       11
+      ]
+     ],
+     "f": [
+      12
+     ]
+    },
+    {
+     "t": "18:29:09",
+     "s": "wide",
+     "ot": "18:28",
      "w": [
       [
        5,
@@ -874,7 +894,46 @@
      ]
     }
    ]
+  },
+  {
+   "venue": "高知",
+   "race_no": 8,
+   "post": "18:45",
+   "final": false,
+   "final_w": false,
+   "at": "18:29",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "18:29:09",
+     "s": "pre",
+     "ot": "18:28",
+     "w": [],
+     "f": [
+      3
+     ]
+    }
+   ],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      3
+     ],
+     "yen": 1000,
+     "p": 0.691,
+     "ev": 1.105,
+     "odds": [
+      1.6,
+      2.1
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-12 18:20"
+ "created": "2026-12-12 18:29"
 }
