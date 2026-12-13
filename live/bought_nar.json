@@ -1,1 +1,1 @@
-{"date": "2026-12-13", "created": "2026-12-13 14:52:24", "races": [{"venue": "高知", "race_no": 1, "bets": [{"type": "複勝", "kumi": [2], "yen": 1000, "status": "done", "t": "14:52:24"}]}]}
+{"date": "2026-12-13", "created": "2026-12-13 14:59:23", "races": [{"venue": "金沢", "race_no": 4, "bets": [{"type": "ワイド", "kumi": [3, 8], "yen": 1500, "status": "done", "t": "14:59:23"}, {"type": "ワイド", "kumi": [3, 6], "yen": 1500, "status": "done", "t": "14:59:23"}]}, {"venue": "高知", "race_no": 1, "bets": [{"type": "複勝", "kumi": [2], "yen": 1000, "status": "done", "t": "14:52:24"}]}]}
