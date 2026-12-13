@@ -752,17 +752,35 @@
    "race_no": 6,
    "post": "18:05",
    "final": false,
-   "final_w": false,
+   "final_w": true,
    "at": "17:50",
-   "at_w": null,
+   "at_w": "17:59:11",
    "at_final": null,
    "note": null,
-   "note_w": null,
+   "note_w": {
+    "lines": [
+     "◎ 1-6  比1.29  1人気・3人気"
+    ],
+    "otime": "17:58",
+    "cname": "第3回九州産グランプリ"
+   },
    "hist": [
     {
      "t": "17:50:05",
      "s": "pre",
      "ot": "17:48",
+     "w": [
+      [
+       1,
+       6
+      ]
+     ],
+     "f": []
+    },
+    {
+     "t": "17:59:11",
+     "s": "wide",
+     "ot": "17:58",
      "w": [
       [
        1,
@@ -783,7 +801,57 @@
      "yen": 3000
     }
    ]
+  },
+  {
+   "venue": "金沢",
+   "race_no": 8,
+   "post": "18:15",
+   "final": false,
+   "final_w": false,
+   "at": "17:59",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "17:59:11",
+     "s": "pre",
+     "ot": "17:58",
+     "w": [
+      [
+       8,
+       9
+      ],
+      [
+       8,
+       12
+      ]
+     ],
+     "f": []
+    }
+   ],
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      8,
+      9
+     ],
+     "yen": 1500
+    },
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      8,
+      12
+     ],
+     "yen": 1500
+    }
+   ]
   }
  ],
- "created": "2026-12-13 17:50"
+ "created": "2026-12-13 17:59"
 }
