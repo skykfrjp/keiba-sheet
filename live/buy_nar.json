@@ -1495,7 +1495,44 @@
     }
    ],
    "bets": []
+  },
+  {
+   "venue": "川崎",
+   "race_no": 12,
+   "post": "20:50",
+   "final": false,
+   "final_w": false,
+   "at": "20:38",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "20:38:00",
+     "s": "pre",
+     "ot": "20:32",
+     "w": [
+      [
+       5,
+       8
+      ]
+     ],
+     "f": []
+    }
+   ],
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      5,
+      8
+     ],
+     "yen": 3000
+    }
+   ]
   }
  ],
- "created": "2026-12-14 20:12"
+ "created": "2026-12-14 20:38"
 }
