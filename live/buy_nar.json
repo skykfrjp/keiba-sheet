@@ -713,18 +713,37 @@
    "venue": "川崎",
    "race_no": 4,
    "post": "16:15",
-   "final": false,
-   "final_w": false,
+   "final": true,
+   "final_w": true,
    "at": "16:00",
    "at_w": null,
-   "at_final": null,
-   "note": null,
+   "at_final": "16:11:00",
+   "note": {
+    "lines": [
+     "◎ 1-5  比1.22  3人気・1人気"
+    ],
+    "otime": "16:10",
+    "cname": "雉鳩(きじはと)賞3歳1",
+    "tag": ""
+   },
    "note_w": null,
    "hist": [
     {
      "t": "16:00:12",
      "s": "pre",
      "ot": "15:58",
+     "w": [
+      [
+       1,
+       5
+      ]
+     ],
+     "f": []
+    },
+    {
+     "t": "16:11:00",
+     "s": "final",
+     "ot": "16:10",
      "w": [
       [
        1,
@@ -787,5 +806,5 @@
    ]
   }
  ],
- "created": "2026-12-16 16:10"
+ "created": "2026-12-16 16:11"
 }
