@@ -112,7 +112,47 @@
      ]
     }
    ]
+  },
+  {
+   "venue": "笠松",
+   "race_no": 1,
+   "post": "10:55",
+   "final": false,
+   "final_w": false,
+   "at": "10:40",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "10:40:09",
+     "s": "pre",
+     "ot": "10:38",
+     "w": [],
+     "f": [
+      8
+     ]
+    }
+   ],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      8
+     ],
+     "yen": 1000,
+     "p": 0.725,
+     "ev": 1.16,
+     "evf": 1.023,
+     "odds": [
+      1.6,
+      2.3
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-17 10:37"
+ "created": "2026-12-17 10:40"
 }
