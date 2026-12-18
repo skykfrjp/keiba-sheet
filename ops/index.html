@@ -30,6 +30,7 @@ nav{display:flex;gap:6px;flex-wrap:wrap}
 <div class="box"><h3>このページについて</h3>
 <p class="mut">PC の管理役（z10）が3分おきに調べて、変わったときに上げる（変わりがなくても30分おき）。サイトへの反映に1〜2分かかる。止まっているはずのないものが止まると、通知も来る。</p>
 <p class="mut">ボタンは命令を ntfy で PC に送るだけ。結果はいつもの通知で返ってくる。合言葉は、この iPhone のブラウザの中にだけ残る（ページには載っていない）。</p>
+<p><button id="usage">この iPhone の回線の ntfy の残りを見る</button></p><p class="mut" id="usagemsg"></p>
 <p><button id="forget">この端末の命令の設定を消す</button></p></div>
 </div>
 <script>
@@ -41,12 +42,26 @@ function cred(){try{return JSON.parse(localStorage.getItem('opsCred')||'null')}c
 (function setup(){const m=/#setup=([^&]+)/.exec(location.hash);if(!m)return;const v=decodeURIComponent(m[1]);const i=v.lastIndexOf('.');
  if(i>0){try{localStorage.setItem('opsCred',JSON.stringify({topic:v.slice(0,i),pass:v.slice(i+1),server:'https://ntfy.sh'}))}catch(e){}}
  history.replaceState(null,'',location.pathname)})();
+/* 12/18：送れなかったときに理由を出し、別の送り方（ntfy のページを開いて送る）を出す */
+async function usageTxt(server){try{const r=await fetch(server+'/v1/account',{cache:'no-store'});if(!r.ok)return 'ntfy の数：読めなかった（'+r.status+'）';
+  const j=await r.json(),l=j.limits||{},t=j.stats||{};return `この回線の ntfy の今日の送信 ${t.messages??'?'}/${l.messages??'?'}（残り ${t.messages_remaining??'?'}${t.reset_at?'・'+new Date(t.reset_at*1000).toLocaleString().slice(5,-3)+' に戻る':''}）`}
+ catch(e){return 'ntfy の数：読めなかった（'+e.name+'）'}}
 async function send(c){const k=cred(),msg=document.getElementById('cmdmsg');
  if(!k){msg.textContent='この端末ではまだ命令を送れない。通知の「管理ページの設定リンク」を1回開く。';return}
  if(!confirm('「'+c+'」を PC に送りますか？'))return;
+ msg.textContent='送っています…';let why='';
  try{const r=await fetch(k.server+'/'+encodeURIComponent(k.topic),{method:'POST',body:k.pass+' '+c});
-  msg.textContent=r.ok?`「${c}」を送った（${new Date().toLocaleTimeString().slice(0,5)}）。結果は通知で届く。PC が受け取るまで最大15秒。`:'送れなかった（'+r.status+'）。';}
- catch(e){msg.textContent='送れなかった（電波?）。もう一度押す。'}}
+  if(r.ok){msg.textContent=`「${c}」を送った（${new Date().toLocaleTimeString().slice(0,5)}）。結果は通知で届く。PC が受け取るまで最大15秒。`;return}
+  let t='';try{t=(await r.json()).error||''}catch(e){}
+  why=`ntfy が受け付けなかった（${r.status}${t?'：'+t:''}${r.headers.get('Retry-After')?'・あと '+r.headers.get('Retry-After')+'秒':''}）`+(r.status==429?'。この回線から ntfy に送れる数の上限に当たっている':'')}
+ catch(e){why=`ブラウザが ntfy に届かなかった（${e.name}: ${e.message}）。電波・ntfy 側の上限・広告ブロックのどれか`}
+ msg.innerHTML='';msg.append($('span','',esc('送れなかった：'+why)));
+ const u=$('div','mut','ntfy の数を調べています…');msg.append(u);usageTxt(k.server).then(x=>u.textContent=x);
+ const a=$('a','','ntfy のページを開いて送る（同じ命令）');a.href=k.server+'/'+encodeURIComponent(k.topic)+'/publish?message='+encodeURIComponent(k.pass+' '+c);
+ a.target='_blank';a.rel='noopener';a.style.cssText='display:inline-block;margin-top:6px;font-weight:700';msg.append(a,
+  $('div','mut','開いたページに「"event":"message"」と出れば送れている。「limit reached」などと出れば ntfy の上限。Wi-Fi なら、モバイル回線に切り替えてもう一度押すと通ることがある（上限は回線ごと）。'))}
+async function tidOf(){const k=cred();if(!k)return '';try{const d=await crypto.subtle.digest('SHA-1',new TextEncoder().encode(k.topic));
+ return [...new Uint8Array(d)].map(x=>x.toString(16).padStart(2,'0')).join('').slice(0,6)}catch(e){return ''}}
 function chip(st,t){return `<span class="chip ${st}">${esc(t||LBL[st])}</span>`}
 function draw(){const m=document.getElementById('main');m.innerHTML='';if(!S)return;
  const age=(Date.now()-new Date(S.checked.replace(' ','T')+':00+09:00'))/60000;
@@ -57,6 +72,19 @@ function draw(){const m=document.getElementById('main');m.innerHTML='';if(!S)ret
  if(bad.length)w.append($('div','box alert','<h3>要確認</h3>'+bad.map(x=>'<p>'+esc(x)+'</p>').join('')));
  for(const g of ['共通','競馬','株']){const b=$('div','box',`<h2>${g}</h2>`);
   S.jobs.filter(j=>j.group===g).forEach(j=>b.append($('div','row',`<span>${esc(j.label)}</span>${chip(j.st,j.st==='ok'?'動いている':j.st==='ng'?'要確認':'—')}${j.st==='ok'?'':`<span class="sub">${esc(j.note)}</span>`}`)));
+  if(g==='共通'&&S.ntfy){const u=S.ntfy.usage||{},l=S.ntfy.log||{};   /* 12/18：通知（ntfy）の様子 */
+   const low=u.ok&&u.limit&&u.remaining!=null&&u.remaining<u.limit*0.1,st=(l.ng||low)?'ng':'ok';
+   b.append($('div','row',`<span>通知（ntfy）</span>${chip(st,l.ng?'送れなかった '+l.ng:low?'残りわずか':'送れている')}<span class="sub">${
+    u.ok?esc(`PC の回線の今日の送信 ${u.messages}/${u.limit}（残り ${u.remaining}${u.reset?'・'+u.reset+' に戻る':''}）`):esc('ntfy の数は読めなかった'+(u.err?'（'+u.err+'）':''))}${
+    '<br>今日のログ：送れた '+(l.ok||0)+'・送れなかった '+(l.ng||0)}${l.last?'<br>最後に送れなかったもの：'+esc(l.last):''}</span>`))}
+  if(g==='共通'&&S.cmd){const x=S.cmd;   /* 12/18：命令の受け取り。この iPhone の送り先が PC と同じトピックかも見る（トピックの指紋で比べる） */
+   const r=$('div','row',`<span>命令の受け取り（PC）</span>${chip(x.ok?'ok':'ng',x.ok?'見に行けている':'見に行けていない')}<span class="sub">${
+    x.ok?'':esc(x.err||'')+'<br>'}最後に受け取った命令：${esc(x.last||'（PC が起動してからはまだ無い）')}${x.ignored?'<br>無視したもの：'+esc(x.ignored):''}<br><span class="tid">この iPhone の送り先：調べています…</span></span>`);
+   b.append(r);tidOf().then(t=>{const e=r.querySelector('.tid');
+    e.textContent=!t?'この iPhone の送り先：まだ設定していない（通知の「管理ページの設定リンク」を開く）':
+     !x.tid?'この iPhone の送り先：PC の側が分からない':
+     t===x.tid?'この iPhone の送り先：PC と同じ':'この iPhone の送り先が PC と違う。通知の「管理ページの設定リンク」のいちばん新しいものを開き直す';
+    if(t&&x.tid&&t!==x.tid)e.style.cssText='color:var(--ng);font-weight:700'})}
   if(g==='共通'&&S.w10){const x=S.w10;b.append($('div','row',`<span>死活監視 w10（iPhone）</span>${chip(x.st,x.st==='ok'?'動いている':'—')}<span class="sub">${esc(x.note)}${x.last?'：'+esc(x.last):''}</span>`))}
   if(g==='競馬'&&S.n05){const n=S.n05;b.append($('div','row',`<span>n05 の状態</span>${chip(n.phase==='記録中'?'ok':/停止/.test(n.phase)?'ng':'off',n.phase||'不明')}<span class="sub">n05 が書いた時刻 ${esc(n.updated||'―')}</span>`));
    n.workers.forEach(w=>b.append($('div','row',`<span>${esc(w.name)}</span>${chip(w.alive?'ok':'off',w.alive?'動いている':'止まっている')}<span class="sub">起動 ${w.starts}回${w.last_exit?'・最後に落ちた '+esc(w.last_exit):''}</span>`)))}
@@ -89,6 +117,7 @@ function amountBox(A){const d=$('div','',''),cap=A.caps||{};d.style.cssText='dis
 async function load(){try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(r.ok){S=await r.json()}else document.getElementById('sub').textContent='状態のファイルがまだない（z10 が最初に上げるのを待つ）'}
  catch(e){document.getElementById('sub').textContent='読み込めなかった（電波?）'}draw()}
 document.getElementById('reload').onclick=load;
+document.getElementById('usage').onclick=async()=>{const m=document.getElementById('usagemsg');m.textContent='調べています…';m.textContent=await usageTxt((cred()||{}).server||'https://ntfy.sh')};
 document.getElementById('forget').onclick=()=>{try{localStorage.removeItem('opsCred')}catch(e){};document.getElementById('cmdmsg').textContent='消した。もう一度使うときは設定リンクを開く。'};
 load();setInterval(()=>{if(document.visibilityState==='visible')load()},60000);
 if(!cred())document.getElementById('cmdmsg').textContent='この端末ではまだ命令を送れない（見るだけはできる）。通知の「管理ページの設定リンク」を1回開くと送れるようになる。';
