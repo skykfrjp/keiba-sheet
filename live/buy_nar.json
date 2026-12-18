@@ -547,7 +547,47 @@
      "yen": 3000
     }
    ]
+  },
+  {
+   "venue": "川崎",
+   "race_no": 1,
+   "post": "14:45",
+   "final": false,
+   "final_w": false,
+   "at": "14:30",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "14:30:08",
+     "s": "pre",
+     "ot": "14:28",
+     "w": [],
+     "f": [
+      6
+     ]
+    }
+   ],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      6
+     ],
+     "yen": 1000,
+     "p": 0.27,
+     "ev": 1.321,
+     "evf": 1.065,
+     "odds": [
+      4.9,
+      35.1
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-18 14:22"
+ "created": "2026-12-18 14:30"
 }
