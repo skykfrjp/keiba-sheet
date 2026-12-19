@@ -54,7 +54,7 @@ const PYURL=c=>'pythonista3://watch/w11_cmd.py?action=run&root=icloud&argv='+enc
 function viaPy(){try{return localStorage.getItem('viaPy')==='1'}catch(e){return false}}
 async function send(c){const k=cred(),msg=document.getElementById('cmdmsg');
  if(viaPy()){if(!confirm('「'+c+'」を Pythonista から PC に送りますか？'))return;
-  msg.textContent=`「${c}」を Pythonista に渡した。Pythonista が送ってページに戻る。結果は通知で届く（iCloud 経由で1分ほど）。`;location.href=PYURL(c);return}
+  msg.textContent=`「${c}」を Pythonista に渡した。Pythonista が送ったら、左上の「◀」でこのページに戻る。結果は通知で届く（iCloud 経由で1分ほど）。`;location.href=PYURL(c);return}
  if(!k){msg.textContent='この端末ではまだ ntfy で命令を送れない。下の「命令は Pythonista で送る」にするか、通知の「管理ページの設定リンク」を1回開く。';return}
  if(!confirm('「'+c+'」を PC に送りますか？'))return;
  msg.textContent='送っています…';let why='';
