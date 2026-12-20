@@ -72,11 +72,11 @@
    "venue": "水沢",
    "race_no": 2,
    "post": "11:10",
-   "final": false,
+   "final": true,
    "final_w": true,
    "at": "10:55",
    "at_w": "11:05:02",
-   "at_final": null,
+   "at_final": "11:07:02",
    "note": null,
    "note_w": null,
    "hist": [
@@ -97,26 +97,17 @@
      "f": [
       6
      ]
+    },
+    {
+     "t": "11:07:02",
+     "s": "final",
+     "ot": "11:02",
+     "w": [],
+     "f": []
     }
    ],
-   "bets": [
-    {
-     "type": "複勝",
-     "tier": "複",
-     "kumi": [
-      6
-     ],
-     "yen": 2000,
-     "p": 0.464,
-     "ev": 2.089,
-     "evf": 1.461,
-     "odds": [
-      4.5,
-      8.0
-     ]
-    }
-   ]
+   "bets": []
   }
  ],
- "created": "2026-12-20 11:05"
+ "created": "2026-12-20 11:07"
 }
