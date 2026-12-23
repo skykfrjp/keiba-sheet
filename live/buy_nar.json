@@ -410,7 +410,44 @@
      "yen": 3000
     }
    ]
+  },
+  {
+   "venue": "金沢",
+   "race_no": 8,
+   "post": "16:20",
+   "final": false,
+   "final_w": false,
+   "at": "16:08",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "16:08:04",
+     "s": "pre",
+     "ot": "16:02",
+     "w": [
+      [
+       3,
+       9
+      ]
+     ],
+     "f": []
+    }
+   ],
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      3,
+      9
+     ],
+     "yen": 3000
+    }
+   ]
   }
  ],
- "created": "2026-12-23 15:57"
+ "created": "2026-12-23 16:08"
 }
