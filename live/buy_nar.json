@@ -512,7 +512,47 @@
      ]
     }
    ]
+  },
+  {
+   "venue": "浦和",
+   "race_no": 6,
+   "post": "14:40",
+   "final": false,
+   "final_w": false,
+   "at": "14:28",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "14:28:03",
+     "s": "pre",
+     "ot": "14:22",
+     "w": [],
+     "f": [
+      6
+     ]
+    }
+   ],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      6
+     ],
+     "yen": 2000,
+     "p": 0.75,
+     "ev": 1.35,
+     "evf": 1.124,
+     "odds": [
+      1.8,
+      2.6
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-25 13:37"
+ "created": "2026-12-25 14:28"
 }
