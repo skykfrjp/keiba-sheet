@@ -338,9 +338,9 @@
    "race_no": 3,
    "post": "13:10",
    "final": false,
-   "final_w": false,
+   "final_w": true,
    "at": "12:55",
-   "at_w": null,
+   "at_w": "13:05:04",
    "at_final": null,
    "note": null,
    "note_w": null,
@@ -356,20 +356,17 @@
       ]
      ],
      "f": []
+    },
+    {
+     "t": "13:05:04",
+     "s": "wide",
+     "ot": "13:02",
+     "w": [],
+     "f": []
     }
    ],
-   "bets": [
-    {
-     "type": "ワイド",
-     "tier": "◎",
-     "kumi": [
-      2,
-      8
-     ],
-     "yen": 3000
-    }
-   ]
+   "bets": []
   }
  ],
- "created": "2026-12-25 12:55"
+ "created": "2026-12-25 13:05"
 }
