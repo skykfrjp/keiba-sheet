@@ -1123,7 +1123,44 @@
     }
    ],
    "bets": []
+  },
+  {
+   "venue": "名古屋",
+   "race_no": 12,
+   "post": "18:50",
+   "final": false,
+   "final_w": false,
+   "at": "18:38",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "18:38:04",
+     "s": "pre",
+     "ot": "18:32",
+     "w": [
+      [
+       11,
+       12
+      ]
+     ],
+     "f": []
+    }
+   ],
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      11,
+      12
+     ],
+     "yen": 3000
+    }
+   ]
   }
  ],
- "created": "2026-12-25 18:22"
+ "created": "2026-12-25 18:38"
 }
