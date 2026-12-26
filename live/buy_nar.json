@@ -373,7 +373,44 @@
     }
    ],
    "bets": []
+  },
+  {
+   "venue": "高知",
+   "race_no": 5,
+   "post": "17:15",
+   "final": false,
+   "final_w": false,
+   "at": "17:00",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "17:00:11",
+     "s": "pre",
+     "ot": "16:58",
+     "w": [
+      [
+       9,
+       12
+      ]
+     ],
+     "f": []
+    }
+   ],
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      9,
+      12
+     ],
+     "yen": 3000
+    }
+   ]
   }
  ],
- "created": "2026-12-26 16:07"
+ "created": "2026-12-26 17:00"
 }
