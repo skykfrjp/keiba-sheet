@@ -47,7 +47,44 @@
      ]
     }
    ]
+  },
+  {
+   "venue": "水沢",
+   "race_no": 3,
+   "post": "11:50",
+   "final": false,
+   "final_w": false,
+   "at": "11:35",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "11:35:09",
+     "s": "pre",
+     "ot": "11:34",
+     "w": [
+      [
+       5,
+       6
+      ]
+     ],
+     "f": []
+    }
+   ],
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      5,
+      6
+     ],
+     "yen": 3000
+    }
+   ]
   }
  ],
- "created": "2026-12-26 10:37"
+ "created": "2026-12-26 11:35"
 }
