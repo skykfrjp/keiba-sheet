@@ -45,7 +45,45 @@
      "yen": 3000
     }
    ]
+  },
+  {
+   "venue": "笠松",
+   "race_no": 1,
+   "post": "10:45",
+   "final": false,
+   "final_w": false,
+   "at": "10:29",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "10:29:07",
+     "s": "pre",
+     "ot": "10:28",
+     "w": [
+      [
+       5,
+       8
+      ]
+     ],
+     "f": []
+    }
+   ],
+   "cut": [],
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      5,
+      8
+     ],
+     "yen": 3000
+    }
+   ]
   }
  ],
- "created": "2026-12-29 10:25"
+ "created": "2026-12-29 10:29"
 }
