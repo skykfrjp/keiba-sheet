@@ -244,7 +244,48 @@
      "up": 3.0
     }
    ]
+  },
+  {
+   "venue": "園田",
+   "race_no": 7,
+   "post": "13:45",
+   "final": false,
+   "final_w": false,
+   "at": "13:29",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "13:29:09",
+     "s": "pre",
+     "ot": "13:28",
+     "w": [],
+     "f": [
+      9
+     ]
+    }
+   ],
+   "cut": [],
+   "bets": [
+    {
+     "type": "複勝",
+     "tier": "複",
+     "kumi": [
+      9
+     ],
+     "yen": 2000,
+     "p": 0.684,
+     "ev": 1.162,
+     "evf": 1.0,
+     "odds": [
+      1.7,
+      2.8
+     ]
+    }
+   ]
   }
  ],
- "created": "2026-12-31 11:57"
+ "created": "2026-12-31 13:29"
 }
