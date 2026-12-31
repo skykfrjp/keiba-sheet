@@ -814,7 +814,45 @@
      "up": 3.7
     }
    ]
+  },
+  {
+   "venue": "大井",
+   "race_no": 10,
+   "post": "16:30",
+   "final": false,
+   "final_w": false,
+   "at": "16:18",
+   "at_w": null,
+   "at_final": null,
+   "note": null,
+   "note_w": null,
+   "hist": [
+    {
+     "t": "16:18:00",
+     "s": "pre",
+     "ot": "16:12",
+     "w": [
+      [
+       8,
+       12
+      ]
+     ],
+     "f": []
+    }
+   ],
+   "cut": [],
+   "bets": [
+    {
+     "type": "ワイド",
+     "tier": "◎",
+     "kumi": [
+      8,
+      12
+     ],
+     "yen": 3000
+    }
+   ]
   }
  ],
- "created": "2026-12-31 15:47"
+ "created": "2026-12-31 16:18"
 }
