@@ -1,1 +1,1 @@
-{"date": "2027-01-01", "created": "2027-01-01 12:32:21", "races": [{"venue": "川崎", "race_no": 4, "bets": [{"type": "複勝", "kumi": [9], "yen": 1000, "status": "done", "t": "12:32:21", "trial": true}]}]}
+{"date": "2027-01-01", "created": "2027-01-01 13:37:10", "races": [{"venue": "川崎", "race_no": 4, "bets": [{"type": "複勝", "kumi": [9], "yen": 1000, "status": "done", "t": "12:32:21", "trial": true}]}, {"venue": "川崎", "race_no": 6, "bets": [{"type": "ワイド", "kumi": [4, 9], "yen": 3000, "status": "done", "t": "13:37:10"}]}]}
